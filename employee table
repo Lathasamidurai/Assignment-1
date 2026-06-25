@@ -1,0 +1,22 @@
+CREATE DATABASE EMPLOYER;
+Use Employer;
+Create Table Employees_Details(
+Emp_Id int Primary key,
+Emp_Name Varchar(30),
+Emp_Dept Varchar(30),
+Emp_Salary Decimal(10,2)
+);
+Insert into Employees_Details Values (2001,'Lavanya','Hr',28000.00),
+(2002,'keerthana','Account',20000.00),
+(2003,'Harini','sales',35000.00),
+(2004,'vijay','Logistics',27000.00),
+(2005,'Vinoth','Finances',30000.00);
+
+Select * From Employees_Details;
+
+Output
+Emp_Id  Emp_Name    Emp_Dept    Emp_Salary
+2001    Lavanya     Hr          28000.00
+2002    Keerthana   Accounts    20000.00
+2003    Harini      Sales       35000.00
+2004    Vijay       Logistics   27000.00
